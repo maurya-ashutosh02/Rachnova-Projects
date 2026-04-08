@@ -1,5 +1,6 @@
 .env
 node_modules
 logs
+.env.exmaple
 
 # Ignore environment variable files
