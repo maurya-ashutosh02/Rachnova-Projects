@@ -136,12 +136,7 @@ npm run dev
 
 ---
 
-## 🔐 Admin Login
 
-```
-Email:    admin@rachnovaprojects.com
-Password: Admin@2024Rachnova
-```
 
 > **Change these** after first login in Site Settings → Admin Profile
 
